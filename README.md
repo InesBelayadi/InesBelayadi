@@ -2,6 +2,8 @@
 
 Cybersecurity student. I test apps and networks, and build tools that catch attacks.
 
+<img src="assets/vine.svg" width="100%" alt="">
+
 **Web security** · OWASP Top 10, Python<br>
 **Network defence** · Suricata, nftables, WireGuard<br>
 **Attack detection** · scikit-learn, XGBoost, SHAP<br>
