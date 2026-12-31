@@ -1,4 +1,4 @@
-<img src="assets/name-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden.">
+<img src="assets/blue-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden.">
 
 <p align="center">
 <img src="assets/tag-student.svg" alt="Cybersecurity, 3rd year">
@@ -21,7 +21,7 @@ I'm Ines, a third-year cybersecurity student in Algeria. I take things apart to 
 <img src="assets/icon-lock.svg" width="20" align="top" alt=""> &nbsp;**Lock them down.** Separate zones, a VPN, and a firewall that says no until someone gives it a good reason.<br>
 `nftables` `WireGuard` `VLANs` `OSPF` `Linux`
 
-<img src="assets/icon-fish.svg" width="20" align="top" alt=""> &nbsp;**Teach models to smell phishing.** They also have to say why, because "trust me" is not evidence.<br>
+<img src="assets/icon-phish.svg" width="20" align="top" alt=""> &nbsp;**Teach models to smell phishing.** They also have to say why, because "trust me" is not evidence.<br>
 `scikit-learn` `XGBoost` `SHAP`
 
 <img src="assets/icon-blocks.svg" width="20" align="top" alt=""> &nbsp;**Build the whole thing.** API, interface, tests, containers. Algorithms from scratch when the assignment insists.<br>
@@ -31,7 +31,7 @@ I'm Ines, a third-year cybersecurity student in Algeria. I take things apart to 
 
 <p align="center">
 <a href="https://github.com/InesBelayadi/ClickSafe"><img src="assets/project-clicksafe.svg" width="400" alt="ClickSafe: spots phishing emails, then argues both sides so you can see why."></a>
-<a href="https://github.com/InesBelayadi/FlowWatch"><img src="assets/project-flowwatch.svg" width="400" alt="FlowWatch: watches network connections and notices the ones up to no good."></a>
+<a href="https://github.com/InesBelayadi/FlowWatch"><img src="assets/project-watchtower.svg" width="400" alt="FlowWatch: watches network connections and notices the ones up to no good."></a>
 <a href="https://github.com/InesBelayadi/Webscan"><img src="assets/project-webscan.svg" width="400" alt="Webscan: looks for holes in websites, but only the ones it may look at."></a>
 <a href="https://github.com/InesBelayadi/enterprise-netsec-lab"><img src="assets/project-netsec-lab.svg" width="400" alt="enterprise-netsec-lab: a company network where nobody gets in without a good reason."></a>
 </p>
