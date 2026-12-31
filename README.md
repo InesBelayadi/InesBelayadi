@@ -32,4 +32,4 @@ I'm Ines, a third-year cybersecurity student in Algeria. I take things apart to 
 
 </details>
 
-[Say hi on LinkedIn](https://www.linkedin.com/in/ines-belayadi-1b1854230). I will check the link first.
+[LinkedIn](https://www.linkedin.com/in/ines-belayadi-1b1854230)
