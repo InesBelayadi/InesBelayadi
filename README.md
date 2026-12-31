@@ -1,6 +1,9 @@
-### Hi, I'm Ines.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg">
+  <img src="assets/line-light.svg" width="666" alt="I find what was meant to stay hidden.">
+</picture>
 
-Cybersecurity student. I test apps and networks, and build tools that catch attacks.
+Ines, cybersecurity student. I test apps and networks, and build tools that catch attacks.
 
 **Web security** &nbsp;`OWASP Top 10` `Python`<br>
 **Network defence** &nbsp;`Suricata` `nftables` `WireGuard`<br>
