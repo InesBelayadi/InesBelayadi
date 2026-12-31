@@ -1,4 +1,4 @@
-<img src="assets/night-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden. A small pixel owl sits on a stack of GitHub contribution squares.">
+<img src="assets/name-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden.">
 
 <p align="center">
 <img src="assets/tag-student.svg" alt="Cybersecurity, 3rd year">
