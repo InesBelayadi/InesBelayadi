@@ -1,4 +1,4 @@
-<img src="assets/blue-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden.">
+<img src="assets/owl-banner.svg" width="100%" alt="Ines Belayadi. I find what was meant to stay hidden. A small white pixel owl sits on a stack of blue squares.">
 
 <p align="center">
 <img src="assets/tag-student.svg" alt="Cybersecurity, 3rd year">
@@ -31,7 +31,7 @@ I'm Ines, a third-year cybersecurity student in Algeria. I take things apart to 
 
 <p align="center">
 <a href="https://github.com/InesBelayadi/ClickSafe"><img src="assets/project-clicksafe.svg" width="400" alt="ClickSafe: spots phishing emails, then argues both sides so you can see why."></a>
-<a href="https://github.com/InesBelayadi/FlowWatch"><img src="assets/project-watchtower.svg" width="400" alt="FlowWatch: watches network connections and notices the ones up to no good."></a>
+<a href="https://github.com/InesBelayadi/FlowWatch"><img src="assets/project-owl.svg" width="400" alt="FlowWatch: watches network connections and notices the ones up to no good."></a>
 <a href="https://github.com/InesBelayadi/Webscan"><img src="assets/project-webscan.svg" width="400" alt="Webscan: looks for holes in websites, but only the ones it may look at."></a>
 <a href="https://github.com/InesBelayadi/enterprise-netsec-lab"><img src="assets/project-netsec-lab.svg" width="400" alt="enterprise-netsec-lab: a company network where nobody gets in without a good reason."></a>
 </p>
